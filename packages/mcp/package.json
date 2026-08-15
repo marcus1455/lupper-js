@@ -1,0 +1,42 @@
+{
+  "name": "@lupper/mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the Lupper public API (stdio). Auth: LUPPER_API_KEY.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "lupper-mcp": "./dist/index.js"
+  },
+  "main": "./dist/server.js",
+  "types": "./dist/server.d.ts",
+  "files": ["dist"],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "lupper": "^0.1.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcus1455/lupper-js.git",
+    "directory": "packages/mcp"
+  },
+  "homepage": "https://docs.lupper.se",
+  "keywords": ["lupper", "mcp", "cursor", "claude"]
+}

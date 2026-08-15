@@ -1,0 +1,36 @@
+{
+  "name": "lupper",
+  "version": "0.1.0",
+  "description": "Official TypeScript SDK for the Lupper public API",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcus1455/lupper-js.git",
+    "directory": "packages/lupper"
+  },
+  "homepage": "https://docs.lupper.se",
+  "keywords": ["lupper", "cdp", "email", "api"]
+}

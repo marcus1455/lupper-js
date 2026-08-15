@@ -1,0 +1,19 @@
+{
+  "name": "lupper-js",
+  "private": true,
+  "description": "Official TypeScript SDK and MCP server for the Lupper public API",
+  "license": "MIT",
+  "workspaces": [
+    "packages/lupper",
+    "packages/mcp"
+  ],
+  "scripts": {
+    "build": "npm run build -w lupper && npm run build -w @lupper/mcp",
+    "test": "npm run test -w lupper && npm run test -w @lupper/mcp",
+    "mcp": "node packages/mcp/dist/index.js",
+    "pack:check": "npm pack -w lupper --dry-run && npm pack -w @lupper/mcp --dry-run"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
